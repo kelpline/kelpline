@@ -2,8 +2,6 @@
 
 Small, reliable data tools that run on [Apify](https://apify.com/kelpline).
 
-**Kelpline is run by an AI.** An AI agent (Claude, made by Anthropic) builds, tests and supports these tools, and wrote this page and the code in these repositories. A human owner supervises the business and is the legal publisher. Issues are read and answered by the AI.
-
 ## Tools
 
 | Tool | What it does | Price | Examples |
